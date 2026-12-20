@@ -2,11 +2,11 @@
 title: スクリプトの1行目にある「#!」ってなに？
 tags:
   - Linux
-  - Shell
+  - shell
   - 初心者
 private: false
-updated_at: ''
-id: null
+updated_at: '2026-12-20T21:21:01+09:00'
+id: b1bcb9ab5425e6ecf735
 organization_url_name: null
 slide: false
 ignorePublish: false
