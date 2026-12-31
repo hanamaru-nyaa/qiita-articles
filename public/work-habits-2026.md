@@ -7,8 +7,8 @@ tags:
   - ClaudeCode
   - 振り返り
 private: false
-updated_at: ''
-id: null
+updated_at: '2026-12-31T18:27:57+09:00'
+id: 0bfdeaa3e739e0de56a4
 organization_url_name: null
 slide: false
 ignorePublish: false
